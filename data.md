@@ -128,7 +128,7 @@ Kali Linux, Windows
 <!-- The first row is your current degree (used in the Overview tile). -->
 | Degree | School | Period | Score |
 |---|---|---|---|
-| B.Sc. Computer Science and Engineering | Jatiya Kabi Kazi Nazrul Islam University | Feb 2023 – Present | CGPA 3.65 |
+| B.Sc. Computer Science and Engineering | Jatiya Kabi Kazi Nazrul Islam University | Feb 2023 – Present | CGPA 3.66 |
 | Higher Secondary Certificate (HSC) | Agricultural University College, Mymensingh | 2021 | GPA 5.00 |
 | Secondary School Certificate (SSC) | Mollickpur Laksmiganj High School, Ishwargonj | 2019 | GPA 5.00 |
 
