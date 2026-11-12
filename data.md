@@ -69,7 +69,7 @@ Kali Linux, Windows
 |---|---|---|---|
 | gold | 1st | RoboFest CTF 2026 | Champion |
 | silver | 2nd | BCS CTF 2026 | 1st Runners-Up |
-| silver | 4th | Cyber Hackathon 2025 Final | 3rd Runner-Up | 
+| indigo | 4th | Cyber Hackathon 2025 Final | 3rd Runner-Up | 
 | teal | 11th | HackerOne Bug Hunt | Onsite · with bounty |
 | indigo | Top 100 | Black Hat CTF | Bugcrowd · 2025 |
 | bronze | Final | z0d1ak CTF | VIT Vellore, India |
