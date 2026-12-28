@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:53:25.074Z",
+  "generatedAt": "2026-12-28T06:30:51.126Z",
   "sources": {
     "medium": {
       "handle": "@ki6uipar1na",
@@ -28,19 +28,6 @@
       "handle": "@ki6uipar1na"
     },
     {
-      "id": "github-bcs-ctf-test",
-      "source": "github",
-      "slug": "bcs-ctf-test",
-      "title": "test",
-      "url": "https://github.com/Ki6uiPar1na/writeup/blob/main/bcs-ctf/test.md",
-      "date": "2026-10-19T21:17:23.000Z",
-      "summary": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.maxconn…",
-      "tags": [],
-      "event": "bcs-ctf",
-      "thumbnail": null,
-      "readingTime": 1
-    },
-    {
       "id": "github-bcs-ctf-another-test",
       "source": "github",
       "slug": "bcs-ctf-another-test",
@@ -48,6 +35,22 @@
       "url": "https://github.com/Ki6uiPar1na/writeup/blob/main/bcs-ctf/another-test.md",
       "date": "2026-09-27T00:00:00.000Z",
       "summary": "another test",
+      "tags": [
+        "web",
+        "ssti"
+      ],
+      "event": "bcs-ctf",
+      "thumbnail": null,
+      "readingTime": 1
+    },
+    {
+      "id": "github-bcs-ctf-test",
+      "source": "github",
+      "slug": "bcs-ctf-test",
+      "title": "Web 3 — SSTI",
+      "url": "https://github.com/Ki6uiPar1na/writeup/blob/main/bcs-ctf/test.md",
+      "date": "2026-09-27T00:00:00.000Z",
+      "summary": "test writeup",
       "tags": [
         "web",
         "ssti"
